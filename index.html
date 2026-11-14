@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SayCO Games</title>
+  <meta name="description" content="SayCO LLC makes games. Our first is Paper Pit: Day Trading Academy.">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .company { padding: 72px 0 36px; }
+    .company h1 { font-size: clamp(34px, 6vw, 52px); margin: 0 0 8px; }
+    .company p { color: var(--muted); max-width: 620px; margin: 0; }
+    .game { display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; }
+    .game img { width: 112px; height: 112px; border-radius: 24px; }
+    .game h3 { margin: 0 0 4px; font-size: 22px; }
+    .game .tag { color: var(--gold); font-weight: 600; margin: 0 0 8px; }
+    @media (max-width: 640px) { .game { grid-template-columns: 1fr; text-align: center; } .game img { margin: 0 auto; } }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="./">SayCO Games</a>
+      <nav>
+        <a href="./" aria-current="page">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap company">
+      <h1>SayCO Games</h1>
+      <p>SayCO LLC is a small game studio in Kentucky. We make games that teach real skills in a safe,
+         playful way.</p>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <h2>Our games</h2>
+        <div class="card game">
+          <img src="img/icon-256.png" alt="Paper Pit app icon">
+          <div>
+            <h3>Paper Pit</h3>
+            <p class="tag">Day Trading Academy</p>
+            <p>Learn the basics of day trading, from reading a chart to sizing a trade and placing a stop,
+               with simulated markets and pretend money. It's a game, not a trading tool, and nothing in it is
+               financial advice. Coming soon to Android and to Windows on Steam.</p>
+            <p style="margin-top:10px"><a href="https://paperpit.app">paperpit.app</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>Support, business or press: <a href="mailto:support@saycogames.com">support@saycogames.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>© 2026 SayCO LLC, Kentucky</span>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="https://paperpit.app">Paper Pit</a>
+    </div>
+  </footer>
+</body>
+</html>
